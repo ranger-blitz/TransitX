@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="/src/output.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <title>TransitX: book buses, trains and cars across Nigeria</title>
+</head>
+
+<body class="bg-chalk font-sans text-[17px] leading-relaxed text-ink antialiased">
+    <header class="sticky top-0 z-40 border-b border-line bg-chalk">
+        <div class="max-w-6xl mx-auto px-5 h-[64px] flex items-center justify-between ">
+            <a href="index.html" class="font-display font-extrabold text-3xl tracking-tight">Transit<span
+                    class="text-sign">X</span></a>
+            <nav class="hidden md:flex items-center gap-[32px]">
+                <a href="index.html"
+                    class="flex font-semibold h-16 items-center border-b-4 border-signal pt-1 text-ink hover:text-ink/80">Home</a>
+                <a href="routes.html"
+                    class="flex font-semibold h-16 items-center border-b-4 border-transparent pt-1 text-ink/70 hover:text-ink">Routes</a>
+                <a href="track.html"
+                    class="flex font-semibold h-16 items-center border-b-4 border-transparent pt-1 text-ink/70 hover:text-ink">Track
+                    trip</a>
+            </nav>
+
+            <div class="flex items-center gap-2">
+                <a href="routes.html"
+                    class="hidden md:inline-flex justify-center items-center bg-signal px-4 h-10 rounded-[6px] font-bold text-ink hover:bg-signal-dark">Book
+                    a trip</a>
+
+                <details class="relative md:hidden">
+                    <summary class="mobile grid size-10 place-items-center rounded-md border border-line">
+                        <i class="ic ic-menu size-5"></i>
+                    </summary>
+                    <nav class="absolute right-0 bg-chalk w-56 rounded-lg border border-line p-3 mt-2">
+                        <a href="index.html"
+                            class="block font-semibold border-l-3 border-signal py-2.5 p-3 text-ink hover:text-ink/80">Home</a>
+                        <a href="routes.html"
+                            class="block font-semibold border-l-3 border-transparent py-2.5 p-3 text-ink/70 hover:text-ink">Routes</a>
+                        <a href="track.html"
+                            class="block font-semibold border-l-3 border-transparent py-2.5 p-3 text-ink/70 hover:text-ink">Track
+                            trip</a>
+                        <a href="routes.html"
+                            class="mt-2 flex h-11 items-center justify-center rounded-md bg-signal font-bold text-ink hover:bg-signal-dark">Book
+                            a trip</a>
+                    </nav>
+                </details>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section
+            class="min-h-[240px] bg-ink bg-[image:linear-gradient(180deg,rgba(14,31,24,0),rgba(14,31,24,0.6)),url('/images/hero.svg')] bg-cover bg-bottom bg-no-repeat pb-24">
+            <div
+                class="max-w-6xl mx-auto px-5 grid grid-cols-1 gap-10 md:grid-cols-[1.05fr_0.95fr] md:items-center  pt-16">
+                <div>
+                    <h1
+                        class="font-display text-[3.4rem] font-extrabold leading-[0.92] tracking-tight sm:text-7xl lg:text-[5.5rem] text-white">
+                        Book your seat before you get to the park.</h1>
+                    <p class="mt-6 max-w-md text-lg text-white/85">Buses, trains and chauffeured cars between Nigerian
+                        cities. Choose a seat, pay online, then follow your trip with your Booking ID.</p>
+                    <a href=""
+                        class="inline-flex font-semibold mt-5 underline underline-offset-4 hover:text-white text-signal">Already
+                        booked? Track your trip</a>
+                </div>
+
+                <div class="on-dark border border-white/15 bg-ink/90 rounded-lg">
+                    <div class="border-b border-white/15 px-5 py-3">
+                        <h2 class="font-display text-xl font-bold text-white">Next departures from Benin</h2>
+                    </div>
+
+                    <a href="routes.html" style="animation-delay: 0ms;"
+                        class="board-row grid grid-cols-[4.25rem_1fr_auto] items-center gap-3 border-b border-white/10 px-5 py-3 hover:bg-white/5">
+                        <span class="font-display text-2xl font-bold tabular-nums text-signal">06:00</span>
+                        <span class="flex gap-2 items-center font-display text-xl font-semibold text-white"><i
+                                class="ic ic-bus size-5 text-white/60" aria-hidden="true"></i>Abuja</span>
+                        <span class="text-sm font-bold text-signal">Boarding</span>
+                    </a>
+
+                    <a href="routes.html" style="animation-delay: 90ms;"
+                        class="board-row grid grid-cols-[4.25rem_1fr_auto] items-center gap-3 border-b border-white/10 px-5 py-3 hover:bg-white/5">
+                        <span class="font-display text-2xl font-bold tabular-nums text-signal">06:30</span>
+                        <span class="flex gap-2 items-center font-display text-xl font-semibold text-white"><i
+                                class="ic ic-train size-5 text-white/60" aria-hidden="true"></i>Port Harcourt</span>
+                        <span class="text-sm text-white">Check-in open</span>
+                    </a>
+
+                    <a href="routes.html" style="animation-delay: 180ms;"
+                        class="board-row grid grid-cols-[4.25rem_1fr_auto] items-center gap-3 border-b border-white/10 px-5 py-3 hover:bg-white/5">
+                        <span class="font-display text-2xl font-bold tabular-nums text-signal">07:00</span>
+                        <span class="flex gap-2 items-center font-display text-xl font-semibold text-white"><i
+                                class="ic ic-train size-5 text-white/60" aria-hidden="true"></i>Ibadan</span>
+                        <span class="text-sm text-white">Check-in open</span>
+                    </a>
+
+                    <a href="routes.html" style="animation-delay: 270ms;"
+                        class="board-row grid grid-cols-[4.25rem_1fr_auto] items-center gap-3 border-b border-white/10 px-5 py-3 hover:bg-white/5">
+                        <span class="font-display text-2xl font-bold tabular-nums text-signal">09:00</span>
+                        <span class="flex gap-2 items-center font-display text-xl font-semibold text-white"><i
+                                class="ic ic-car size-5 text-white/60" aria-hidden="true"></i>Delta</span>
+                        <span class="text-sm text-white/60">Scheduled</span>
+                    </a>
+
+                    <a href="routes.html" style="animation-delay: 360ms;"
+                        class="board-row grid grid-cols-[4.25rem_1fr_auto] items-center gap-3 border-b border-white/10 px-5 py-3 hover:bg-white/5">
+                        <span class="font-display text-2xl font-bold tabular-nums text-signal">10:00</span>
+                        <span class="flex gap-2 items-center font-display text-xl font-semibold text-white"><i
+                                class="ic ic-car size-5 text-white/60" aria-hidden="true"></i>Lagos</span>
+                        <span class="text-sm text-white/60">Scheduled</span>
+                    </a>
+
+                    <a href="routes.html" style="animation-delay: 450ms;"
+                        class="board-row grid grid-cols-[4.25rem_1fr_auto] items-center gap-3 border-b border-white/10 px-5 py-3 hover:bg-white/5">
+                        <span class="font-display text-2xl font-bold tabular-nums text-signal">12:00</span>
+                        <span class="flex gap-2 items-center font-display text-xl font-semibold text-white"><i
+                                class="ic ic-bus size-5 text-white/60" aria-hidden="true"></i>Jigawa</span>
+                        <span class="text-sm text-white/60">Scheduled</span>
+                    </a>
+
+                    <p class="px-5 py-3 text-sm text-white/60">Select a row to see seats.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="search" class="on-dark mx-auto max-w-6xl scroll-mt-20 px-5 -mt-14">
+            <div class="bg-sign rounded-xl p-2">
+                <div class="bg-sign border-2 border-white/80 p-6 rounded-lg text-white">
+                    <div class="flex flex-wrap gap-6 text-lg font-semibold">
+                        <input type="radio" name="mode" id="m-bus" checked class="peer/bus sr-only">
+                        <input type="radio" name="mode" id="m-train" class="peer/train sr-only">
+                        <input type="radio" name="mode" id="m-car" class="peer/car sr-only">
+                        <input type="radio" name="mode" id="m-track" class="peer/track sr-only">
+
+                        <label for="m-bus"
+                            class="flex items-center gap-2 border-b-4 border-transparent pb-2 pt-1 text-lg font-semibold text-white/70 hover:text-white peer-checked/bus:border-signal peer-checked/bus:text-white peer-focus-visible/bus:outline-2 peer-focus-visible/bus:outline-signal">
+                            <i class="ic ic-bus size-5" aria-hidden="true"></i>Buses
+                        </label>
+                        <label for="m-train"
+                            class="flex items-center gap-2 border-b-4 border-transparent pb-2 pt-1 text-lg font-semibold text-white/70 hover:text-white peer-checked/train:border-signal peer-checked/train:text-white peer-focus-visible/train:outline-2 peer-focus-visible/train:outline-signal">
+                            <i class="ic ic-train size-5" aria-hidden="true"></i>Trains
+                        </label>
+                        <label for="m-car"
+                            class="flex items-center gap-2 border-b-4 border-transparent pb-2 pt-1 text-lg font-semibold text-white/70 hover:text-white peer-checked/car:border-signal peer-checked/car:text-white peer-focus-visible/car:outline-2 peer-focus-visible/car:outline-signal">
+                            <i class="ic ic-car size-5" aria-hidden="true"></i>Car rentals
+                        </label>
+                        <label for="m-track"
+                            class="flex items-center gap-2 border-b-4 border-transparent pb-2 pt-1 text-lg font-semibold text-white/70 hover:text-white peer-checked/track:border-signal peer-checked/track:text-white peer-focus-visible/track:outline-2 peer-focus-visible/track:outline-signal">
+                            <i class="ic ic-ticket size-5" aria-hidden="true"></i>Track trip
+                        </label>
+
+                        <form action="routes.html"
+                            class="hidden w-full border-t border-white/25 pt-5 peer-checked/bus:block">
+                            <div class="grid grid-cols-1 gap-3 lg:grid-cols-[1fr_1fr_1fr_10rem_auto] lg:items-end">
+
+                                <label class="block text-sm font-medium">Leaving from
+                                    <select name="from" class="mt-1 h-12 w-full rounded-md bg-white px-3 text-ink">
+                                        <option selected>Lagos</option>
+                                        <option>Abuja</option>
+                                        <option>Port Harcourt</option>
+                                        <option>Kano</option>
+                                        <option>Enugu</option>
+                                        <option>Ibadan</option>
+                                        <option>Kaduna</option>
+                                        <option>Delta</option>
+                                        <option>Jigawa</option>
+
+
+                                    </select>
+                                </label>
+
+                                <label class="block text-sm font-medium">Going to
+                                    <select name="to" class="mt-1 h-12 w-full rounded-md bg-white px-3 text-ink">
+                                        <option selected>Abuja</option>
+                                        <option>Lagos</option>
+                                        <option>Port Harcourt</option>
+                                        <option>Kano</option>
+                                        <option>Enugu</option>
+                                        <option>Ibadan</option>
+                                        <option>Kaduna</option>
+                                        <option>Delta</option>
+                                        <option>Jigawa</option>
+                                    </select>
+                                </label>
+
+                                <label class="block text-sm font-medium">Travel date
+                                    <input name="date" type="date" value="2026-12-02"
+                                        class="mt-1 h-12 w-full rounded-md bg-white px-3 text-ink">
+                                </label>
+
+                                <label class="block text-sm font-medium">Passengers
+                                    <select name="pax" class="mt-1 h-12 w-full rounded-md bg-white px-3 text-ink">
+                                        <option selected>1 passenger</option>
+                                        <option>2 passengers</option>
+                                        <option>3 passengers</option>
+                                        <option>4 passengers</option>
+                                        <option>5 passengers</option>
+                                        <option>6 passengers</option>
+                                    </select>
+                                </label>
+
+                                <button
+                                    class="flex h-12 items-center justify-center gap-2 rounded-md bg-signal px-6 text-lg font-bold text-ink hover:bg-signal-dark">
+                                    <i class="ic ic-search size-5" aria-hidden="true"></i>Search routes
+                                </button>
+                            </div>
+
+                            <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-3">
+                                <input type="checkbox" id="rt-bus"
+                                    class="peer/rt size-5 accent-signal cursor-pointer hover:accent-sign">
+                                <label for="rt-bus" class="font-medium cursor-pointer hover:text-white/70">Round
+                                    trip</label>
+                                <label class="hidden items-center gap-2 text-sm font-medium peer-checked/rt:flex">
+                                    Return date
+                                    <input name="return" type="date" value="2026-11-29"
+                                        class="h-10 rounded-md bg-white px-3 text-ink">
+                                </label>
+                            </div>
+                        </form>
+
+
+                        <form action="routes.html"
+                            class="hidden w-full border-t border-white/25 pt-5 peer-checked/train:block">
+                            <div class="grid grid-cols-1 gap-3 lg:grid-cols-[1fr_1fr_1fr_10rem_auto] lg:items-end">
+
+                                <label class="block text-sm font-medium">Leaving from
+                                    <select name="from" class="mt-1 h-12 w-full rounded-md bg-white px-3 text-ink">
+                                        <option selected>Lagos</option>
+                                        <option>Abuja</option>
+                                        <option>Port Harcourt</option>
+                                        <option>Kano</option>
+                                        <option>Enugu</option>
+                                        <option>Ibadan</option>
+                                        <option>Kaduna</option>
+                                        <option>Delta</option>
+                                        <option>Jigawa</option>
+
+
+                                    </select>
+                                </label>
+
+                                <label class="block text-sm font-medium">Going to
+                                    <select name="to" class="mt-1 h-12 w-full rounded-md bg-white px-3 text-ink">
+                                        <option selected>Abuja</option>
+                                        <option>Lagos</option>
+                                        <option>Port Harcourt</option>
+                                        <option>Kano</option>
+                                        <option>Enugu</option>
+                                        <option>Ibadan</option>
+                                        <option>Kaduna</option>
+                                        <option>Delta</option>
+                                        <option>Jigawa</option>
+                                    </select>
+                                </label>
+
+                                <label class="block text-sm font-medium">Travel date
+                                    <input name="date" type="date" value="2026-12-02"
+                                        class="mt-1 h-12 w-full rounded-md bg-white px-3 text-ink">
+                                </label>
+
+                                <label class="block text-sm font-medium">Passengers
+                                    <select name="pax" class="mt-1 h-12 w-full rounded-md bg-white px-3 text-ink">
+                                        <option selected>1 passenger</option>
+                                        <option>2 passengers</option>
+                                        <option>3 passengers</option>
+                                        <option>4 passengers</option>
+                                        <option>5 passengers</option>
+                                        <option>6 passengers</option>
+                                    </select>
+                                </label>
+
+                                <button
+                                    class="flex h-12 items-center justify-center gap-2 rounded-md bg-signal px-6 text-lg font-bold text-ink hover:bg-signal-dark">
+                                    <i class="ic ic-search size-5" aria-hidden="true"></i>Search routes
+                                </button>
+                            </div>
+
+                            <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-3">
+                                <input type="checkbox" id="rt-train"
+                                    class="peer/rt size-5 accent-signal cursor-pointer hover:accent-sign">
+                                <label for="rt-train" class="font-medium cursor-pointer hover:text-white/70">Round
+                                    trip</label>
+                                <label class="hidden items-center gap-2 text-sm font-medium peer-checked/rt:flex">
+                                    Return date
+                                    <input name="return" type="date" value="2026-11-29"
+                                        class="h-10 rounded-md bg-white px-3 text-ink">
+                                </label>
+                            </div>
+                        </form>
+
+
+                        <form action="routes.html"
+                            class="hidden w-full border-t border-white/25 pt-5 peer-checked/car:block">
+                            <div class="grid grid-cols-1 gap-3 lg:grid-cols-[1fr_1fr_1fr_10rem_auto] lg:items-end">
+
+                                <label class="block text-sm font-medium">Pick-up city
+                                    <select name="from" class="mt-1 h-12 w-full rounded-md bg-white px-3 text-ink">
+                                        <option selected>Lagos</option>
+                                        <option>Abuja</option>
+                                        <option>Port Harcourt</option>
+                                        <option>Kano</option>
+                                        <option>Enugu</option>
+                                        <option>Ibadan</option>
+                                        <option>Kaduna</option>
+                                        <option>Delta</option>
+                                        <option>Jigawa</option>
+
+
+                                    </select>
+                                </label>
+
+                                <label class="block text-sm font-medium">Drop-off city
+                                    <select name="to" class="mt-1 h-12 w-full rounded-md bg-white px-3 text-ink">
+                                        <option selected>Abuja</option>
+                                        <option>Lagos</option>
+                                        <option>Port Harcourt</option>
+                                        <option>Kano</option>
+                                        <option>Enugu</option>
+                                        <option>Ibadan</option>
+                                        <option>Kaduna</option>
+                                        <option>Delta</option>
+                                        <option>Jigawa</option>
+                                    </select>
+                                </label>
+
+                                <label class="block text-sm font-medium">Pick-up date
+                                    <input name="date" type="date" value="2026-12-02"
+                                        class="mt-1 h-12 w-full rounded-md bg-white px-3 text-ink">
+                                </label>
+
+                                <label class="block text-sm font-medium">Passengers
+                                    <select name="pax" class="mt-1 h-12 w-full rounded-md bg-white px-3 text-ink">
+                                        <option selected>1 passenger</option>
+                                        <option>2 passengers</option>
+                                        <option>3 passengers</option>
+                                        <option>4 passengers</option>
+                                        <option>5 passengers</option>
+                                        <option>6 passengers</option>
+                                    </select>
+                                </label>
+
+                                <button
+                                    class="flex h-12 items-center justify-center gap-2 rounded-md bg-signal px-6 text-lg font-bold text-ink hover:bg-signal-dark">
+                                    <i class="ic ic-search size-5" aria-hidden="true"></i>Find cars
+                                </button>
+                            </div>
+
+                            <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-3">
+                                <input type="checkbox" id="rt-car"
+                                    class="peer/rt size-5 accent-signal cursor-pointer hover:accent-sign">
+                                <label for="rt-car" class="font-medium cursor-pointer hover:text-white/70">Round
+                                    trip</label>
+                                <label class="hidden items-center gap-2 text-sm font-medium peer-checked/rt:flex">
+                                    Return date
+                                    <input name="return" type="date" value="2026-11-29"
+                                        class="h-10 rounded-md bg-white px-3 text-ink">
+                                </label>
+                            </div>
+                        </form>
+
+                        <form action="track.html#result"
+                            class="hidden w-full border-t border-white/25 pt-5 peer-checked/track:block">
+                            <div class="grid grid-cols-1 gap-3 lg:grid-cols-[1fr_1fr_auto] lg:items-end">
+                                <label class="block text-sm font-medium">Booking ID
+                                    <input name="id" required placeholder="TX-48213" autocomplete="off"
+                                        class="mt-1 h-12 w-full rounded-md bg-white px-3 text-ink uppercase placeholder:normal-case placeholder:text-muted">
+                                </label>
+                                <label class="block text-sm font-medium">Email used to book
+                                    <input name="email" type="email" required placeholder="you@example.com"
+                                        autocomplete="email" class="mt-1 h-12 w-full rounded-md bg-white px-3 text-ink">
+                                </label>
+                                <button
+                                    class="h-12 rounded-md bg-signal px-6 text-lg font-bold text-ink hover:bg-signal-dark">Track
+                                    trip</button>
+                            </div>
+                            <p class="mt-3 text-sm">No booking yet? <a href="track.html#result"
+                                    class="font-semibold text-signal underline underline-offset-4">Open the demo
+                                    booking</a></p>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="max-w-6xl mx-auto px-5 pt-20">
+            <h2 class="font-display text-4xl font-bold sm:text-5xl">What you can book</h2>
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 mt-6">
+                <a href="routes.html"
+                    class="group  flex flex-col rounded-lg border border-line bg-white p-5 transition hover:-translate-y-1 hover:border-ink">
+                    <span class="grid size-11 rounded-md bg-sign text-white place-items-center">
+                        <i class="ic ic-bus size-5" aria-hidden="true"></i>
+                    </span>
+                    <h3 class="mt-4 font-display text-2xl font-bold">
+                        Intercity bus
+                    </h3>
+                    <p class="mt-1 text-muted">
+                        Air-conditioned coaches. Pick your seat on the map.
+                    </p>
+                    <span class="mt-auto pt-4 font-semibold group-hover:underline">
+                        See buses
+                    </span>
+                </a>
+
+                <a href="routes.html"
+                    class="group  flex flex-col rounded-lg border border-line bg-white p-5 transition hover:-translate-y-1 hover:border-ink">
+                    <span class="grid size-11 rounded-md bg-ink text-white place-items-center">
+                        <i class="ic ic-train size-5" aria-hidden="true"></i>
+                    </span>
+                    <h3 class="mt-4 font-display text-2xl font-bold">
+                        Train
+                    </h3>
+                    <p class="mt-1 text-muted">
+                        Shorter city pairs, with assigned seats.
+                    </p>
+                    <span class="mt-auto pt-4 font-semibold group-hover:underline">
+                        See trains
+                    </span>
+                </a>
+
+                <a href="routes.html"
+                    class="group  flex flex-col rounded-lg border border-line bg-white p-5 transition hover:-translate-y-1 hover:border-ink">
+                    <span class="grid size-11 rounded-md bg-signal text-ink place-items-center">
+                        <i class="ic ic-car size-5" aria-hidden="true"></i>
+                    </span>
+                    <h3 class="mt-4 font-display text-2xl font-bold">
+                        Chauffeured cars
+                    </h3>
+                    <p class="mt-1 text-muted">
+                        A whole sedan andn driver, door to door.
+                    </p>
+                    <span class="mt-auto pt-4 font-semibold group-hover:underline">
+                        See cars.
+                    </span>
+                </a>
+
+
+                <a href="#offers"
+                    class="group  flex flex-col rounded-lg border border-line bg-white p-5 transition hover:-translate-y-1 hover:border-ink">
+                    <span class="grid size-11 rounded-md bg-mist text-ink place-items-center">
+                        <i class="ic ic-users size-5" aria-hidden="true"></i>
+                    </span>
+                    <h3 class="mt-4 font-display text-2xl font-bold">
+                        Group travel
+                    </h3>
+                    <p class="mt-1 text-muted">
+                        Four or more passengers get 20% off with GROUP20.
+                    </p>
+                    <span class="mt-auto pt-4 font-semibold group-hover:underline">
+                        See offers
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <section id="popular" class="mx-auto max-w-6xl px-5 pt-20 scroll-mt-20">
+            <div class="flex flex-wrap items-end justify-between gap-4">
+                <h2 class="font-display text-4xl font-bold sm:text-5xl">
+                    Popular routes
+                </h2>
+                <div class="flex flex-wrap gap-2" aria-label="Vehicle type">
+                    <span class="inline-flex">
+                        <input type="radio" name="pf" id="p-all" class="peer sr-only" checked>
+                        <label for="p-all"
+                            class="inline-flex h-10 items-center rounded-full border border-line bg-white px-4 font-semibold peer-checked:border-ink peer-checked:bg-ink peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-sign peer-checked:hover:text-white/70 hover:text-ink/70">All</label>
+                    </span>
+                    <span class="inline-flex">
+                        <input type="radio" name="pf" id="p-bus" class="peer sr-only">
+                        <label for="p-bus"
+                            class="inline-flex h-10 items-center rounded-full border border-line bg-white px-4 font-semibold peer-checked:border-ink peer-checked:bg-ink peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-sign peer-checked:hover:text-white/70 hover:text-ink/70">Buses</label>
+                    </span>
+                    <span class="inline-flex">
+                        <input type="radio" name="pf" id="p-train" class="peer sr-only">
+                        <label for="p-train"
+                            class="inline-flex h-10 items-center rounded-full border border-line bg-white px-4 font-semibold peer-checked:border-ink peer-checked:bg-ink peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-sign peer-checked:hover:text-white/70 hover:text-ink/70">Trains</label>
+                    </span>
+                    <span class="inline-flex">
+                        <input type="radio" name="pf" id="p-car" class="peer sr-only">
+                        <label for="p-car"
+                            class="inline-flex h-10 items-center rounded-full border border-line bg-white px-4 font-semibold peer-checked:border-ink peer-checked:bg-ink peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-sign peer-checked:hover:text-white/70 hover:text-ink/70">Cars</label>
+                    </span>
+                </div>
+            </div>
+
+            <div class="mt-6 grid grid-cols-1 sm:grid-col-2 lg:grid-cols-3 gap-4">
+                <a data-type="bus" href="routes.html"
+                    class="group block overflow-hidden  rounded-lg border border-line bg-white transition hover:-translate-y-1 hover:border-ink">
+                    <div class="relative flex h-32 items-end bg-sign p-5 text-white">
+                        <span class="font-display text-5xl font-extrabold tracking-tight">
+                            BEN <span class="opacity-60">to</span> ABJ
+                        </span>
+                        <span class="absolute right-4 top-4 opacity-70">
+                            <i class="ic ic-bus size-6" aria-hidden="true"></i>
+                        </span>
+                    </div>
+
+                    <div class="p-5">
+                        <h3 class="font-display text-2xl font-bold">Benin to Abuja</h3>
+                        <p class="text-muted">Bus, 11 h 30 min</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <p><span class="text-muted">From </span><span class="font-bold">₦38,000</span></p>
+                            <span class="font-semibold text-sign group-hover:underline">
+                                View seats
+                            </span>
+                        </div>
+                    </div>
+                </a>
+
+                <a data-type="bus" href="routes.html"
+                    class="group block overflow-hidden  rounded-lg border border-line bg-white transition hover:-translate-y-1 hover:border-ink">
+                    <div class="relative flex h-32 items-end bg-sign p-5 text-white">
+                        <span class="font-display text-5xl font-extrabold tracking-tight">
+                            BEN <span class="opacity-60">to</span> LOS
+                        </span>
+                        <span class="absolute right-4 top-4 opacity-70">
+                            <i class="ic ic-bus size-6" aria-hidden="true"></i>
+                        </span>
+                    </div>
+
+                    <div class="p-5">
+                        <h3 class="font-display text-2xl font-bold">Benin to Lagos</h3>
+                        <p class="text-muted">Bus, 6 h</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <p><span class="text-muted">From </span><span class="font-bold">₦28,000</span></p>
+                            <span class="font-semibold text-sign group-hover:underline">
+                                View seats
+                            </span>
+                        </div>
+                    </div>
+                </a>
+
+                <a data-type="train" href="routes.html"
+                    class="group block overflow-hidden  rounded-lg border border-line bg-white transition hover:-translate-y-1 hover:border-ink">
+                    <div class="relative flex h-32 items-end bg-ink p-5 text-white">
+                        <span class="font-display text-5xl font-extrabold tracking-tight">
+                            BEN <span class="opacity-60">to</span> IBA
+                        </span>
+                        <span class="absolute right-4 top-4 opacity-70">
+                            <i class="ic ic-train size-6" aria-hidden="true"></i>
+                        </span>
+                    </div>
+
+                    <div class="p-5">
+                        <h3 class="font-display text-2xl font-bold">Benin to Ibadan</h3>
+                        <p class="text-muted">Train, 3 h 30 min</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <p><span class="text-muted">From </span><span class="font-bold">₦8,000</span></p>
+                            <span class="font-semibold text-sign group-hover:underline">
+                                View seats
+                            </span>
+                        </div>
+                    </div>
+                </a>
+
+                <a data-type="train" href="routes.html"
+                    class="group block overflow-hidden  rounded-lg border border-line bg-white transition hover:-translate-y-1 hover:border-ink">
+                    <div class="relative flex h-32 items-end bg-ink p-5 text-white">
+                        <span class="font-display text-5xl font-extrabold tracking-tight">
+                            BEN <span class="opacity-60">to</span> KAD
+                        </span>
+                        <span class="absolute right-4 top-4 opacity-70">
+                            <i class="ic ic-train size-6" aria-hidden="true"></i>
+                        </span>
+                    </div>
+
+                    <div class="p-5">
+                        <h3 class="font-display text-2xl font-bold">Benin to Kaduna</h3>
+                        <p class="text-muted">Train, 5 h 30 min</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <p><span class="text-muted">From </span><span class="font-bold">₦12,000</span></p>
+                            <span class="font-semibold text-sign group-hover:underline">
+                                View seats
+                            </span>
+                        </div>
+                    </div>
+                </a>
+
+                <a data-type="car" href="routes.html"
+                    class="group block overflow-hidden  rounded-lg border border-line bg-white transition hover:-translate-y-1 hover:border-ink">
+                    <div class="relative flex h-32 items-end bg-signal p-5 text-ink">
+                        <span class="font-display text-5xl font-extrabold tracking-tight">
+                            BEN <span class="opacity-60">to</span> ABJ
+                        </span>
+                        <span class="absolute right-4 top-4 opacity-70">
+                            <i class="ic ic-car size-6" aria-hidden="true"></i>
+                        </span>
+                    </div>
+
+                    <div class="p-5">
+                        <h3 class="font-display text-2xl font-bold">Benin to Abuja</h3>
+                        <p class="text-muted">Car, 9 h</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <p><span class="text-muted">From </span><span class="font-bold">₦120,000</span></p>
+                            <span class="font-semibold text-sign group-hover:underline">
+                                View seats
+                            </span>
+                        </div>
+                    </div>
+                </a>
+
+                <a data-type="car" href="routes.html"
+                    class="group block overflow-hidden  rounded-lg border border-line bg-white transition hover:-translate-y-1 hover:border-ink">
+                    <div class="relative flex h-32 items-end bg-signal p-5 text-ink">
+                        <span class="font-display text-5xl font-extrabold tracking-tight">
+                            BEN <span class="opacity-60">to</span> IBA
+                        </span>
+                        <span class="absolute right-4 top-4 opacity-70">
+                            <i class="ic ic-car size-6" aria-hidden="true"></i>
+                        </span>
+                    </div>
+
+                    <div class="p-5">
+                        <h3 class="font-display text-2xl font-bold">Benin to Ibadan</h3>
+                        <p class="text-muted">Bus, 5 h 10 min</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <p><span class="text-muted">From </span><span class="font-bold">₦70,000</span></p>
+                            <span class="font-semibold text-sign group-hover:underline">
+                                View seats
+                            </span>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <section id="how" class="max-w-6xl mx-auto px-5 pt-20 scroll-mt-20">
+            <h2 class="font-display text-4xl font-bold sm:text-5xl">How booking works</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
+                <div class="flex gap-6">
+                    <span class="font-display text-sign text-6xl leading-none font-extrabold">1</span>
+                    <div>
+                        <h3 class="text-2xl font-bold tracking-tight">Search and choose</h3>
+                        <p class="mt-1 text-muted">Enter your cities and date, then compare departures by price and
+                            duration.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <span class="font-display text-sign text-6xl leading-none font-extrabold">2</span>
+                    <div>
+                        <h3 class="text-2xl font-bold tracking-tight">Select your seat</h3>
+                        <p class="mt-1 text-muted">Pick seats on the seat map and add the passenger's details.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <span class="font-display text-sign text-6xl leading-none font-extrabold">3</span>
+                    <div>
+                        <h3 class="text-2xl font-bold tracking-tight">Pay and go</h3>
+                        <p class="mt-1 text-muted">Pay online and get a Booking ID. Use it with your email to track the
+                            trip.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="offers" class="max-w-6xl mx-auto px-5 pt-20 scroll-mt-20">
+            <h2 class="font-display text-4xl font-bold sm:text-5xl">Offers</h2>
+            <p class="text-muted mt-2">Quote the code when you book.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
+                <div class="bg-white rounded-lg border-2 border-dashed border-ink/40 p-5">
+                    <p class="font-display text-4xl font-extrabold">FIRST15</p>
+                    <p class="text-muted">15% off on your first booking</p>
+                </div>
+
+                <div class="bg-white rounded-lg border-2 border-dashed border-ink/40 p-5">
+                    <p class="font-display text-4xl font-extrabold">GROUP20</p>
+                    <p class="text-muted">20% off for 4 or more passengers</p>
+                </div>
+
+                <div class="bg-white rounded-lg border-2 border-dashed border-ink/40 p-5">
+                    <p class="font-display text-4xl font-extrabold">WEEKEND</p>
+                    <p class="text-muted">10% off on Saturday and Sunday trips</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="mx-auto mt-20 max-w-6xl scroll-mt-20 px-5 grid grid-cols-1 md:grid-cols-2 gap-10">
+            <div>
+                <h2 class="font-display text-4xl font-bold sm:text-5xl">
+                    About Transit<span class="text-sign">X</span>
+                </h2>
+                <p class="mt-6">Here at Transit<span class="text-sign">X</span>, we put intercity buses, trains and
+                    chauffeured cars
+                    into one booking flow, so you can compare options and choose your own seat in a few minutes.</p>
+            </div>
+            <dl class="divide-y divide-line border-y border-line">
+                <div class="py-4">
+                    <dt class="font-display text-2xl font-bold">
+                        A seat map for buses and trains
+                    </dt>
+                    <dd class="text-muted">
+                        See which seats are free and pick yours.
+                    </dd>
+                </div>
+
+                <div class="py-4">
+                    <dt class="font-display text-2xl font-bold">
+                        One price
+                    </dt>
+                    <dd class="text-muted">
+                        The fare shown is the fare you pay, minus any promo code.
+                    </dd>
+                </div>
+
+                <div class="py-4">
+                    <dt class="font-display text-2xl font-bold">
+                        Trip status in one place
+                    </dt>
+                    <dd class="text-muted">
+                        Look up any booking with its ID and your email.
+                    </dd>
+                </div>
+            </dl>
+
+        </section>
+
+        <section id="faq" class="max-w-6xl px-5 mx-auto scroll-mt-20">
+            <h2 class="font-display text-4xl font-bold sm:text-5xl">Questions</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 mt-6 gap-x-10">
+                <div class="border-t border-line">
+                    <details class="group border-b border-line py-4">
+                        <summary class="flex items-center justify-between text-lg font-semibold"> How do I change or
+                            cancel my tickets?
+                            <i class="ic ic-plus size-5 transition group-open:rotate-45"></i>
+                        </summary>
+                        <p class="mt-3 text-muted">
+                            Open Track trip, enter your booking ID and email, then choose Change date or Cancel booking.
+                            Both are available up to 24 hours before departure. <br>
+                            Cancelling refunds 90% of the fare!!!
+                        </p>
+                    </details>
+                    <details class="group border-b border-line py-4">
+                        <summary class="flex items-center justify-between text-lg font-semibold"> How do I change or
+                            cancel my tickets?
+                            <i class="ic ic-plus size-5 transition group-open:rotate-45"></i>
+                        </summary>
+                        <p class="mt-3 text-muted group-open:flex">
+                            Buses and trains: one 23 kg bag and one small carry-on per passenger. <br>
+                            Cars: two bags per passenger depending on boot space.
+                        </p>
+                    </details>
+                    <details class="group border-b border-line py-4">
+                        <summary class="flex items-center justify-between text-lg font-semibold"> How do I pay?
+                            <i class="ic ic-plus size-5 transition group-open:rotate-45"></i>
+                        </summary>
+                        <p class="mt-3 text-muted group-open:flex">
+                            By card, bank transfer or USSD. Your Booking ID appears on screen as soon as payment goes
+                            through.
+                        </p>
+                    </details>
+                </div>
+                <div class="border-t border-line">
+                    <details class="group border-b border-line py-4">
+                        <summary class="flex items-center justify-between text-lg font-semibold"> How early should I
+                            arrive?
+                            <i class="ic ic-plus size-5 transition group-open:rotate-45"></i>
+                        </summary>
+                        <p class="mt-3 text-muted group-open:flex">
+                            Buses: 30 minutes before departure. <br>
+                            Trains: 45 minutes.
+                            Cars: be ready at your pick-up point 10 minutes early.
+                        </p>
+                    </details>
+                    <details class="group border-b border-line py-4">
+                        <summary class="flex items-center justify-between text-lg font-semibold"> Do children need a
+                            ticket?
+                            <i class="ic ic-plus size-5 transition group-open:rotate-45"></i>
+                        </summary>
+                        <p class="mt-3 text-muted group-open:flex">
+                            Children aged 3 and over need their own seat and ticket. Under 3s travel free on a lap. Cars
+                            are priced per vehicle.
+                        </p>
+                    </details>
+                    <details class="group border-b border-line py-4">
+                        <summary class="flex items-center justify-between text-lg font-semibold"> How does trip tracking
+                            work?
+                            <i class="ic ic-plus size-5 transition group-open:rotate-45"></i>
+                        </summary>
+                        <p class="hidden mt-3 text-muted group-open:flex">
+                            Enter your Booking ID and email on Track trip. You'll see check-in, boarding and en-route
+                            status, plus the next stop once you're moving.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-road mt-24">
+            <div class="max-w-6xl px-5 mx-auto flex flex-wrap items-center justify-between py-16 text-white gap-6">
+                <h2 class="max-w-xl font-display text-4xl font-extrabold sm:text-5xl">Your seat is waiting.</h2>
+                <a href="routes.html"
+                    class="inline-flex h-12 items-center rounded-md bg-signal px-6 text-lg font-bold text-ink hover:bg-signal-dark">Book
+                    a trip</a>
+            </div>
+        </section>
+
+        <footer class="bg-ink on-dark text-white/75">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 gap-10 px-5 py-14 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
+                <div>
+                    <a href="index.html" class="font-display text-3xl font-extrabold text-white">Transit<span
+                            class="text-signal">X</span></a>
+                    <p class="mt-3 max-w-xs">Buses, trains and chauffeured cars in one booking flow.</p>
+
+                    <form action="#subscribed" class="mt-6">
+                        <label for="subs" class="font-semibold text-white">Get offers by email</label>
+                        <div class="flex mt-2 gap-2">
+                            <input type="email" id="subs" name="email" required placeholder="you@email.com"
+                                autocomplete="email"
+                                class="h-11 w-0 min-w-0 flex-1 rounded-md border border-white/25 bg-white/10 px-3 text-white placeholder:text-white/45">
+                            <button
+                                class="h-11 rounded-md bg-signal px-4 font-bold text-ink hover:bg-signal-dark">Subscribe</button>
+                        </div>
+                        <p id="subscribed" class="msg mt-2 font-semibold text-signal" role="status">Subscribed. Offers
+                            will arrive at that address.</p>
+                    </form>
+                </div>
+            </div>
+        </footer>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,53 @@
+/* Plain CSS for things Tailwind classes can't do. No JavaScript anywhere on this site. */
+html{scroll-behavior:smooth}
+button:not(:disabled),summary,select,label[for],.seat span{cursor:pointer}
+:focus-visible{outline:2px solid #0A6B3D;outline-offset:2px}
+.on-sign :focus-visible,.on-dark :focus-visible{outline-color:#FFC72C}
+summary{list-style:none}summary::-webkit-details-marker{display:none}
+.tnum{font-variant-numeric:tabular-nums}
+
+/* Icons: one mask per icon, coloured by the text colour */
+.ic{display:inline-block;flex:none;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+
+/* Background image. To use a real photo, change only the file name below (e.g. images/hero.jpg). */
+.bg-road{background:linear-gradient(180deg,rgba(14,31,24,0),rgba(14,31,24,.6)),url("images/hero.svg") center bottom/cover no-repeat #0E1F18}
+
+/* Departure board: rows flip in once on load */
+.board-row{animation:flip .55s cubic-bezier(.2,.7,.2,1) both;transform-origin:50% 0}
+@keyframes flip{from{opacity:0;transform:rotateX(-80deg)}to{opacity:1;transform:none}}
+
+/* Filter chips (radio buttons + :has) */
+#popular:has(#p-bus:checked) [data-type]:not([data-type=bus]),
+#popular:has(#p-train:checked) [data-type]:not([data-type=train]),
+#popular:has(#p-car:checked) [data-type]:not([data-type=car]),
+#trips:has(#f-bus:checked) [data-type]:not([data-type=bus]),
+#trips:has(#f-train:checked) [data-type]:not([data-type=train]),
+#trips:has(#f-car:checked) [data-type]:not([data-type=car]){display:none}
+
+/* Routes page: chosen trip drives the summary and the seat map */
+[data-sum],.carnote{display:none}
+main:has(#t1:checked) [data-sum=t1]{display:block}
+main:has(#t2:checked) [data-sum=t2]{display:block}
+main:has(#t3:checked) [data-sum=t3]{display:block}
+main:has(#t4:checked) [data-sum=t4]{display:block}
+main:has(#t5:checked) [data-sum=t5]{display:block}
+main:has(#t6:checked) [data-sum=t6]{display:block}
+main:has(#t5:checked,#t6:checked) .seatmap{display:none}
+main:has(#t5:checked,#t6:checked) .carnote{display:block}
+
+/* Seat map: checkboxes. The counter shows how many seats are ticked. */
+.seat{position:relative;display:block}
+.seat input{position:absolute;opacity:0;pointer-events:none}
+.seat span{display:grid;place-items:center;width:2.25rem;height:2.25rem;border:1px solid rgba(14,31,24,.3);border-radius:6px;background:#fff;font-weight:600;font-size:.875rem}
+.seat span:hover{background:rgba(10,107,61,.15)}
+.seat input:checked+span{background:#0A6B3D;border-color:#0A6B3D;color:#fff}
+.seat input:disabled+span{background:#D3D8D0;border-color:#D3D8D0;color:rgba(14,31,24,.35);text-decoration:line-through;cursor:not-allowed}
+.seat input:focus-visible+span{outline:2px solid #0A6B3D;outline-offset:2px}
+.seatmap{counter-reset:seats}.seat input:checked{counter-increment:seats}
+.count::after{content:counter(seats)}
+
+/* Messages that appear when a link or form points at them (#id) */
+.msg{display:none}.msg:target{display:block}
+#result{display:none}#result:target,#result:has(:target){display:block}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
