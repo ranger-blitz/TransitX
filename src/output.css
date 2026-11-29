@@ -50,6 +50,7 @@
     --color-mist: #E3E9E1;
     --color-line: #D3D8D0;
     --color-muted: #56615A;
+    --color-alert: #B42318;
     --color-signal-dark: #EDB400;
     --font-display: "Barlow Condensed", ui-sans-serif, system-ui, sans-serif;
   }
@@ -289,6 +290,10 @@
   .inline-flex {
     display: inline-flex;
   }
+  .size-4 {
+    width: calc(var(--spacing) * 4);
+    height: calc(var(--spacing) * 4);
+  }
   .size-5 {
     width: calc(var(--spacing) * 5);
     height: calc(var(--spacing) * 5);
@@ -335,8 +340,14 @@
   .w-full {
     width: 100%;
   }
+  .max-w-6 {
+    max-width: calc(var(--spacing) * 6);
+  }
   .max-w-6xl {
     max-width: var(--container-6xl);
+  }
+  .max-w-\[1110px\] {
+    max-width: 1110px;
   }
   .max-w-md {
     max-width: var(--container-md);
@@ -407,6 +418,11 @@
   .gap-\[32px\] {
     gap: 32px;
   }
+  :where(.space-y-2 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 2) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 2) * calc(1 - var(--tw-space-y-reverse)));
+  }
   .gap-x-4 {
     column-gap: calc(var(--spacing) * 4);
   }
@@ -455,6 +471,10 @@
     border-style: var(--tw-border-style);
     border-width: 2px;
   }
+  .border-6 {
+    border-style: var(--tw-border-style);
+    border-width: 6px;
+  }
   .border-y {
     border-block-style: var(--tw-border-style);
     border-block-width: 1px;
@@ -493,6 +513,9 @@
   }
   .border-transparent {
     border-color: transparent;
+  }
+  .border-white {
+    border-color: var(--color-white);
   }
   .border-white\/10 {
     border-color: color-mix(in srgb, #fff 10%, transparent);
@@ -593,6 +616,9 @@
   .py-4 {
     padding-block: calc(var(--spacing) * 4);
   }
+  .py-5 {
+    padding-block: calc(var(--spacing) * 5);
+  }
   .py-14 {
     padding-block: calc(var(--spacing) * 14);
   }
@@ -607,6 +633,9 @@
   }
   .pt-5 {
     padding-top: calc(var(--spacing) * 5);
+  }
+  .pt-6 {
+    padding-top: calc(var(--spacing) * 6);
   }
   .pt-16 {
     padding-top: calc(var(--spacing) * 16);
@@ -695,6 +724,9 @@
   .tracking-tight {
     --tw-tracking: var(--tracking-tight);
     letter-spacing: var(--tracking-tight);
+  }
+  .text-alert {
+    color: var(--color-alert);
   }
   .text-ink {
     color: var(--color-ink);
@@ -927,6 +959,9 @@
         color: color-mix(in oklab, var(--color-white) 70%, transparent);
       }
     }
+    .hover\:underline:hover {
+      text-decoration-line: underline;
+    }
     .hover\:accent-sign:hover {
       accent-color: var(--color-sign);
     }
@@ -1106,6 +1141,11 @@ button:not(:disabled), summary, select, label[for], .seat span {
 .msg:target {
   display: block;
 }
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
 @property --tw-divide-y-reverse {
   syntax: "*";
   inherits: false;
@@ -1171,6 +1211,7 @@ button:not(:disabled), summary, select, label[for], .seat span {
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
+      --tw-space-y-reverse: 0;
       --tw-divide-y-reverse: 0;
       --tw-border-style: solid;
       --tw-leading: initial;
