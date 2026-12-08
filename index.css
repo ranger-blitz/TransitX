@@ -154,9 +154,18 @@ label[for],
 }
 
 .msg {
-  display:none
+  display: none
 }
 
 .msg:target {
+  display: block;
+}
+
+#result {
+  display: none;
+}
+
+#result:target,
+#result:has(:target) {
   display: block;
 }
